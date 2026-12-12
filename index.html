@@ -50,10 +50,10 @@
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
+        <a href="#gallery">Gallery</a>
         <a href="#collections">Collections</a>
         <a href="#process">How it works</a>
         <a href="#about">About</a>
-        <a href="#gallery">Gallery</a>
         <a href="#reviews">Reviews</a>
         <a href="#contact" class="btn btn--primary btn--sm nav__cta">Free measurement</a>
       </nav>
@@ -167,6 +167,72 @@
         </div>
       </div>
     </section>
+
+    <!-- ============ Gallery ============ -->
+    <section class="section section--dark" id="gallery">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Ideas for every room</h2>
+          <p>Looks we can recreate for you, from soft sheers to full-length drapes. Tap any photo to see it larger.</p>
+        </header>
+
+        <div class="gallery reveal">
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="0" aria-label="View larger: Floor-length grey curtains beside a bed against a dark wall">
+              <img src="assets/gallery/bedroom-drapes.jpg" alt="Floor-length grey curtains beside a bed against a dark wall" loading="lazy" decoding="async" width="1400" height="1400" />
+            </button>
+            <figcaption>Bedroom drapes</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="1" aria-label="View larger: Neutral full-height curtains framing a bedroom window">
+              <img src="assets/gallery/hotel-bedroom.jpg" alt="Neutral full-height curtains framing a bedroom window" loading="lazy" decoding="async" width="1400" height="933" />
+            </button>
+            <figcaption>Hotel-style bedroom</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="2" aria-label="View larger: Traditional drapes on arched windows in a large bedroom">
+              <img src="assets/gallery/classic-drapes.jpg" alt="Traditional drapes on arched windows in a large bedroom" loading="lazy" decoding="async" width="1400" height="1050" />
+            </button>
+            <figcaption>Classic drapes</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="3" aria-label="View larger: Light grey curtains beside a sofa in a living room">
+              <img src="assets/gallery/living-sheers.jpg" alt="Light grey curtains beside a sofa in a living room" loading="lazy" decoding="async" width="1400" height="2100" />
+            </button>
+            <figcaption>Living room sheers</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="4" aria-label="View larger: White curtain on a black rod next to a bed with plants">
+              <img src="assets/gallery/cosy-bedroom.jpg" alt="White curtain on a black rod next to a bed with plants" loading="lazy" decoding="async" width="1400" height="1400" />
+            </button>
+            <figcaption>Cosy bedroom</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="5" aria-label="View larger: White curtains on three windows in a grey living room">
+              <img src="assets/gallery/living-room.jpg" alt="White curtains on three windows in a grey living room" loading="lazy" decoding="async" width="1400" height="933" />
+            </button>
+            <figcaption>Living room</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-index="6" aria-label="View larger: Sheer curtain on a tall window in a bright apartment">
+              <img src="assets/gallery/apartment.jpg" alt="Sheer curtain on a tall window in a bright apartment" loading="lazy" decoding="async" width="1400" height="934" />
+            </button>
+            <figcaption>Open-plan apartment</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+      <button type="button" class="lightbox__close" data-close aria-label="Close">&times;</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" data-step="-1" aria-label="Previous photo">&#8249;</button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCap"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" data-step="1" aria-label="Next photo">&#8250;</button>
+    </dialog>
 
     <!-- ============ Collections ============ -->
     <section class="section" id="collections">
@@ -284,72 +350,6 @@
         </div>
       </div>
     </section>
-
-    <!-- ============ Gallery ============ -->
-    <section class="section section--dark" id="gallery">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow">Gallery</p>
-          <h2>Ideas for every room</h2>
-          <p>Looks we can recreate for you, from soft sheers to full-length drapes. Tap any photo to see it larger.</p>
-        </header>
-
-        <div class="gallery reveal">
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="0" aria-label="View larger: Floor-length grey curtains beside a bed against a dark wall">
-              <img src="assets/gallery/bedroom-drapes.jpg" alt="Floor-length grey curtains beside a bed against a dark wall" loading="lazy" decoding="async" width="1400" height="1400" />
-            </button>
-            <figcaption>Bedroom drapes</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="1" aria-label="View larger: Neutral full-height curtains framing a bedroom window">
-              <img src="assets/gallery/hotel-bedroom.jpg" alt="Neutral full-height curtains framing a bedroom window" loading="lazy" decoding="async" width="1400" height="933" />
-            </button>
-            <figcaption>Hotel-style bedroom</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="2" aria-label="View larger: Traditional drapes on arched windows in a large bedroom">
-              <img src="assets/gallery/classic-drapes.jpg" alt="Traditional drapes on arched windows in a large bedroom" loading="lazy" decoding="async" width="1400" height="1050" />
-            </button>
-            <figcaption>Classic drapes</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="3" aria-label="View larger: Light grey curtains beside a sofa in a living room">
-              <img src="assets/gallery/living-sheers.jpg" alt="Light grey curtains beside a sofa in a living room" loading="lazy" decoding="async" width="1400" height="2100" />
-            </button>
-            <figcaption>Living room sheers</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="4" aria-label="View larger: White curtain on a black rod next to a bed with plants">
-              <img src="assets/gallery/cosy-bedroom.jpg" alt="White curtain on a black rod next to a bed with plants" loading="lazy" decoding="async" width="1400" height="1400" />
-            </button>
-            <figcaption>Cosy bedroom</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="5" aria-label="View larger: White curtains on three windows in a grey living room">
-              <img src="assets/gallery/living-room.jpg" alt="White curtains on three windows in a grey living room" loading="lazy" decoding="async" width="1400" height="933" />
-            </button>
-            <figcaption>Living room</figcaption>
-          </figure>
-          <figure class="gallery__item">
-            <button type="button" class="gallery__btn" data-index="6" aria-label="View larger: Sheer curtain on a tall window in a bright apartment">
-              <img src="assets/gallery/apartment.jpg" alt="Sheer curtain on a tall window in a bright apartment" loading="lazy" decoding="async" width="1400" height="934" />
-            </button>
-            <figcaption>Open-plan apartment</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
-      <button type="button" class="lightbox__close" data-close aria-label="Close">&times;</button>
-      <button type="button" class="lightbox__nav lightbox__nav--prev" data-step="-1" aria-label="Previous photo">&#8249;</button>
-      <figure class="lightbox__figure">
-        <img id="lightboxImg" src="" alt="" />
-        <figcaption id="lightboxCap"></figcaption>
-      </figure>
-      <button type="button" class="lightbox__nav lightbox__nav--next" data-step="1" aria-label="Next photo">&#8250;</button>
-    </dialog>
 
     <!-- ============ Reviews ============ -->
     <section class="section section--tint" id="reviews">
@@ -472,10 +472,10 @@
         <span>Classic Curtains</span>
       </a>
       <nav class="footer__nav" aria-label="Footer">
+        <a href="#gallery">Gallery</a>
         <a href="#collections">Collections</a>
         <a href="#process">How it works</a>
         <a href="#about">About</a>
-        <a href="#gallery">Gallery</a>
         <a href="#contact">Contact</a>
       </nav>
       <p class="footer__copy">© <span id="year"></span> Classic Curtains. All rights reserved.</p>
