@@ -3,7 +3,7 @@
   "use strict";
 
   // Business WhatsApp number in international format, digits only.
-  var WHATSAPP_NUMBER = "971500000000";
+  var WHATSAPP_NUMBER = "971504804842";
 
   document.documentElement.classList.remove("no-js");
 
