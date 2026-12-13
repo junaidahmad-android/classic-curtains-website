@@ -369,6 +369,8 @@ em { font-style: italic; color: var(--accent); }
 .contact__list li { display: flex; align-items: center; gap: .85rem; }
 .contact__list svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .contact__list a:hover { color: var(--accent); }
+.contact__label { min-width: 5.2rem; font-size: .85rem; color: var(--muted); }
+.contact__list svg.contact__wa { fill: var(--wa); stroke: none; }
 
 .areas { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
 .areas > span { font-size: .85rem; color: var(--muted); margin-right: .2rem; }
