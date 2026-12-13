@@ -142,4 +142,15 @@
       startX = null;
     });
   }
+
+  // Shop map: load the Google Map on the real site. Where the page sits inside
+  // another site's frame (e.g. a preview tool), embedded maps are usually blocked,
+  // so keep the map-style backdrop instead of showing a browser error.
+  var mapFrame = document.querySelector(".map__frame[data-src]");
+  if (mapFrame) {
+    var framed = true;
+    try { framed = window.self !== window.top; } catch (err) { framed = true; }
+    if (framed) mapFrame.closest(".map").classList.add("map--static");
+    else mapFrame.src = mapFrame.dataset.src;
+  }
 })();
